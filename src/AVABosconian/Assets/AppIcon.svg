@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- AVABosconian's icon: a ring-shaped space station on four spokes around a glowing core, with a small fighter firing at it
+       across a starfield, on a deep-space tile. The source of AppIcon.ico, AppIcon.png and AppIcon.icns: run
+       make-icons.sh after changing it. AppIcon-small.svg is the same picture with fewer, heavier shapes, for 24 px and under. -->
+  <defs>
+    <radialGradient id="panel" cx="0.6" cy="0.6" r="0.8">
+      <stop offset="0" stop-color="#14304a"/>
+      <stop offset="1" stop-color="#040a16"/>
+    </radialGradient>
+    <radialGradient id="core" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fff4c0"/>
+      <stop offset="0.5" stop-color="#ff9a20"/>
+      <stop offset="1" stop-color="#b02a10"/>
+    </radialGradient>
+    <clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="52"/></clipPath>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="url(#panel)"/>
+  <g clip-path="url(#tile)" fill="#d8e8ff">
+    <circle cx="36" cy="40" r="2.5"/><circle cx="96" cy="26" r="2"/><circle cx="210" cy="34" r="2.5"/><circle cx="232" cy="96" r="2"/>
+    <circle cx="28" cy="150" r="2"/><circle cx="60" cy="226" r="2.5"/><circle cx="230" cy="226" r="2"/><circle cx="120" cy="60" r="1.8"/>
+  </g>
+  <!-- the station -->
+  <g stroke-linecap="round"><path d="M150 72 V228 M72 150 H228" stroke="#7ab8e8" stroke-width="12"/></g>
+  <circle cx="150" cy="150" r="66" fill="none" stroke="#c8ecff" stroke-width="30"/>
+  <circle cx="150" cy="150" r="66" fill="none" stroke="#3aa0e0" stroke-width="20"/>
+  <g fill="#ffe070"><circle cx="150" cy="84" r="5"/><circle cx="216" cy="150" r="5"/><circle cx="150" cy="216" r="5"/><circle cx="84" cy="150" r="5"/></g>
+  <circle cx="150" cy="150" r="24" fill="url(#core)" stroke="#ffe0a0" stroke-width="4"/>
+  <!-- the fighter and its shots -->
+  <g transform="translate(62 78) rotate(-45)">
+    <path d="M0 -30 L12 8 L22 20 L8 16 L0 24 L-8 16 L-22 20 L-12 8 Z" fill="#f0f4f8" stroke="#30405a" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M0 -14 L5 2 L-5 2 Z" fill="#e0303a"/>
+  </g>
+  <g stroke="#ff5a6a" stroke-width="6" stroke-linecap="round"><path d="M86 102 L98 114"/><path d="M106 122 L114 130"/></g>
+  <rect x="8.5" y="8.5" width="239" height="239" rx="51.5" fill="none" stroke="#3a6a9a" stroke-opacity="0.6" stroke-width="5"/>
+</svg>
